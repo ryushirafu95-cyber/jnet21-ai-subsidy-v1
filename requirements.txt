@@ -1,0 +1,20 @@
+# Core
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Database
+airtable-python-wrapper==0.15.3
+
+# AI APIs
+openai==1.12.0
+anthropic==0.25.3
+
+# Payment
+stripe==7.8.0
+
+# Web Framework
+flask==3.0.0
+gunicorn==21.2.0
+
+# Testing
+pytest==7.4.3
